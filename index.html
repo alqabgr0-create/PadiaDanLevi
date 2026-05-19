@@ -1,0 +1,1100 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Padia & Levi Wedding</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    background:#050505;
+    color:white;
+    font-family:'Montserrat',sans-serif;
+    overflow-x:hidden;
+}
+
+/* BACKGROUND */
+
+.bg{
+    position:fixed;
+    width:100%;
+    height:100%;
+    top:0;
+    left:0;
+    z-index:-2;
+    background:
+    linear-gradient(rgba(0,0,0,.65),rgba(0,0,0,.8)),
+    url('foto1.jpg');
+    background-size:cover;
+    background-position:center;
+    filter:brightness(.9);
+}
+
+.glow1,
+.glow2{
+    position:fixed;
+    border-radius:50%;
+    filter:blur(120px);
+    z-index:-1;
+}
+
+.glow1{
+    width:300px;
+    height:300px;
+    background:#d4af37;
+    top:-100px;
+    right:-100px;
+    opacity:.2;
+}
+
+.glow2{
+    width:300px;
+    height:300px;
+    background:#ff4fa0;
+    bottom:-100px;
+    left:-100px;
+    opacity:.15;
+}
+
+/* HERO */
+
+.hero{
+    width:100%;
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    padding:20px;
+    position:relative;
+}
+
+.hero-content{
+    animation:fade 2s ease;
+}
+
+.hero h3{
+    letter-spacing:10px;
+    font-weight:300;
+    font-size:14px;
+    color:#d4af37;
+    margin-bottom:20px;
+}
+
+.hero h1{
+    font-size:130px;
+    font-family:'Great Vibes',cursive;
+    line-height:1.1;
+    text-shadow:0 0 25px rgba(255,255,255,.2);
+}
+
+.hero p{
+    margin-top:25px;
+    font-size:18px;
+    letter-spacing:5px;
+    color:#eee;
+}
+
+.line{
+    width:220px;
+    height:1px;
+    background:#d4af37;
+    margin:30px auto;
+}
+
+.open-btn{
+    display:inline-block;
+    margin-top:40px;
+    padding:18px 45px;
+    border:1px solid #d4af37;
+    color:#fff;
+    text-decoration:none;
+    border-radius:60px;
+    transition:.5s;
+    backdrop-filter:blur(8px);
+}
+
+.open-btn:hover{
+    background:#d4af37;
+    color:#000;
+    transform:translateY(-5px);
+}
+
+/* SECTION */
+
+.section{
+    width:100%;
+    padding:120px 20px;
+    display:flex;
+    justify-content:center;
+}
+
+.card{
+    width:100%;
+    max-width:1100px;
+    background:rgba(255,255,255,.05);
+    border:1px solid rgba(255,255,255,.08);
+    border-radius:35px;
+    backdrop-filter:blur(14px);
+    padding:70px;
+    box-shadow:0 0 50px rgba(0,0,0,.4);
+}
+
+.title{
+    text-align:center;
+    margin-bottom:70px;
+}
+
+.title h2{
+    font-size:70px;
+    font-family:'Great Vibes',cursive;
+    color:#d4af37;
+}
+
+.title p{
+    margin-top:15px;
+    opacity:.8;
+    line-height:1.8;
+}
+
+/* COUPLE */
+
+.couple{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:50px;
+}
+
+.person{
+    text-align:center;
+}
+
+.person img{
+    width:280px;
+    height:280px;
+    border-radius:50%;
+    object-fit:cover;
+    border:5px solid rgba(212,175,55,.4);
+    box-shadow:0 0 40px rgba(212,175,55,.3);
+}
+
+.person h1{
+    margin-top:30px;
+    font-size:60px;
+    font-family:'Great Vibes',cursive;
+    color:#fff;
+}
+
+.person p{
+    margin-top:15px;
+    line-height:2;
+    opacity:.8;
+}
+
+/* COUNTDOWN */
+
+.countdown{
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+    gap:25px;
+    margin-top:40px;
+}
+
+.box{
+    width:180px;
+    height:180px;
+    border-radius:30px;
+    background:rgba(255,255,255,.04);
+    border:1px solid rgba(255,255,255,.08);
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    flex-direction:column;
+    transition:.5s;
+}
+
+.box:hover{
+    transform:translateY(-10px);
+    background:rgba(212,175,55,.15);
+}
+
+.box h1{
+    font-size:65px;
+    color:#d4af37;
+}
+
+.box span{
+    margin-top:10px;
+    letter-spacing:4px;
+    font-size:13px;
+}
+
+/* LOCATION */
+
+.location{
+    text-align:center;
+}
+
+.location h1{
+    font-size:80px;
+    font-family:'Great Vibes',cursive;
+    color:#d4af37;
+}
+
+.location p{
+    margin-top:25px;
+    line-height:2.2;
+    opacity:.85;
+}
+
+.maps-btn{
+    display:inline-block;
+    margin-top:40px;
+    padding:18px 45px;
+    border-radius:60px;
+    background:#d4af37;
+    color:#000;
+    text-decoration:none;
+    font-weight:600;
+    transition:.4s;
+}
+
+.maps-btn:hover{
+    transform:scale(1.08);
+}
+
+/* FOOTER */
+
+footer{
+    text-align:center;
+    padding:80px 20px;
+}
+
+footer h1{
+    font-family:'Great Vibes',cursive;
+    font-size:80px;
+    color:#d4af37;
+}
+
+footer p{
+    margin-top:15px;
+    opacity:.7;
+}
+
+/* MUSIC */
+
+.music{
+    position:fixed;
+    right:25px;
+    bottom:25px;
+    width:75px;
+    height:75px;
+    border:none;
+    border-radius:50%;
+    background:#d4af37;
+    color:#000;
+    font-size:28px;
+    cursor:pointer;
+    box-shadow:0 0 30px rgba(212,175,55,.5);
+    transition:.4s;
+}
+
+.music:hover{
+    transform:scale(1.1) rotate(15deg);
+}
+
+/* ANIMATION */
+
+@keyframes fade{
+    from{
+        opacity:0;
+        transform:translateY(40px);
+    }
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+/* MOBILE */
+
+@media(max-width:900px){
+
+    .hero h1{
+        font-size:80px;
+    }
+
+    .card{
+        padding:40px 25px;
+    }
+
+    .couple{
+        grid-template-columns:1fr;
+    }
+
+    .person img{
+        width:220px;
+        height:220px;
+    }
+
+    .title h2{
+        font-size:50px;
+    }
+
+    .location h1{
+        font-size:55px;
+    }
+
+    .box{
+        width:140px;
+        height:140px;
+    }
+
+    .box h1{
+        font-size:45px;
+    }
+
+}
+
+.gallery{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:20px;
+}
+
+.gallery-item{
+    position:relative;
+    overflow:hidden;
+    border-radius:28px;
+    height:320px;
+    cursor:pointer;
+    border:1px solid rgba(255,255,255,.08);
+    background:#111;
+}
+
+.gallery-item.big{
+    grid-column:span 2;
+    height:420px;
+}
+
+.gallery-item.wide{
+    grid-column:span 2;
+}
+
+.gallery-item img{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+    transition:1.2s;
+}
+
+.gallery-item::before{
+    content:"";
+    position:absolute;
+    inset:0;
+    background:linear-gradient(
+        to top,
+        rgba(0,0,0,.75),
+        rgba(0,0,0,.1),
+        transparent
+    );
+    z-index:1;
+}
+
+.overlay{
+    position:absolute;
+    left:30px;
+    bottom:25px;
+    z-index:2;
+    transform:translateY(20px);
+    opacity:0;
+    transition:.6s;
+}
+
+.overlay h3{
+    font-size:30px;
+    color:white;
+    font-family:'Great Vibes',cursive;
+    margin-bottom:5px;
+}
+
+.overlay span{
+    color:#d4af37;
+    letter-spacing:3px;
+    font-size:12px;
+}
+
+.gallery-item:hover img{
+    transform:scale(1.15);
+}
+
+.gallery-item:hover .overlay{
+    opacity:1;
+    transform:translateY(0);
+}
+
+.gallery-item::after{
+    content:"❤";
+    position:absolute;
+    top:20px;
+    right:20px;
+    width:50px;
+    height:50px;
+    border-radius:50%;
+    background:rgba(255,255,255,.12);
+    backdrop-filter:blur(10px);
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    z-index:3;
+    font-size:20px;
+    opacity:0;
+    transition:.5s;
+}
+
+.gallery-item:hover::after{
+    opacity:1;
+}
+
+@media(max-width:900px){
+
+.gallery{
+    grid-template-columns:1fr;
+}
+
+.gallery-item.big,
+.gallery-item.wide{
+    grid-column:span 1;
+    height:300px;
+}
+
+.gallery-item{
+    height:260px;
+}
+
+.overlay h3{
+    font-size:24px;
+}
+
+}
+
+
+.rekening-wrapper{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(340px,1fr));
+    gap:30px;
+    align-items:stretch;
+}
+
+.rekening-card{
+    position:relative;
+    overflow:hidden;
+    background:linear-gradient(
+        145deg,
+        rgba(255,255,255,.06),
+        rgba(255,255,255,.02)
+    );
+
+    border:1px solid rgba(255,255,255,.08);
+    border-radius:32px;
+
+    padding:45px 35px;
+
+    min-height:420px;
+
+    display:flex;
+    flex-direction:column;
+    justify-content:space-between;
+    align-items:center;
+
+    text-align:center;
+
+    backdrop-filter:blur(14px);
+
+    transition:.5s;
+}
+
+.rekening-card:hover{
+    transform:translateY(-10px);
+    border-color:rgba(212,175,55,.35);
+    box-shadow:0 0 40px rgba(212,175,55,.12);
+}
+
+.rekening-card::before{
+    content:"";
+    position:absolute;
+    width:240px;
+    height:240px;
+    border-radius:50%;
+    background:#d4af37;
+    top:-140px;
+    right:-120px;
+    opacity:.07;
+}
+
+.bank-logo{
+    width:140px;
+    height:55px;
+    object-fit:contain;
+    margin-bottom:35px;
+    filter:brightness(10);
+    z-index:2;
+}
+
+.rekening-card h3{
+    font-size:14px;
+    letter-spacing:4px;
+    color:#d4af37;
+    margin-bottom:18px;
+    z-index:2;
+}
+
+.rekening-card h1{
+    font-size:38px;
+    font-weight:600;
+    letter-spacing:3px;
+    margin-bottom:18px;
+    line-height:1.4;
+    word-break:break-word;
+    z-index:2;
+}
+
+.rekening-card p{
+    opacity:.75;
+    margin-bottom:35px;
+    font-size:16px;
+    z-index:2;
+}
+
+.copy-btn{
+    width:100%;
+    max-width:240px;
+
+    padding:16px 25px;
+
+    border:none;
+    border-radius:60px;
+
+    background:#d4af37;
+    color:#000;
+
+    font-size:15px;
+    font-weight:600;
+    letter-spacing:1px;
+
+    cursor:pointer;
+
+    transition:.4s;
+
+    z-index:2;
+}
+
+.copy-btn:hover{
+    transform:scale(1.05);
+    box-shadow:0 0 25px rgba(212,175,55,.35);
+}
+
+@media(max-width:768px){
+
+.rekening-wrapper{
+    grid-template-columns:1fr;
+}
+
+.rekening-card{
+    min-height:auto;
+    padding:40px 25px;
+}
+
+.rekening-card h1{
+    font-size:30px;
+}
+
+.bank-logo{
+    width:120px;
+}
+
+}
+
+.wa-box{
+    width:100%;
+    max-width:700px;
+    margin:60px auto 0;
+    padding:45px 35px;
+    border-radius:35px;
+    background:rgba(255,255,255,.05);
+    border:1px solid rgba(255,255,255,.08);
+    backdrop-filter:blur(12px);
+    text-align:center;
+}
+
+.wa-box h2{
+    font-size:55px;
+    font-family:'Great Vibes',cursive;
+    color:#d4af37;
+    margin-bottom:35px;
+}
+
+.wa-box input,
+.wa-box textarea{
+    width:100%;
+    border:none;
+    outline:none;
+    background:rgba(255,255,255,.07);
+    color:white;
+    border-radius:25px;
+    padding:20px 25px;
+    font-size:16px;
+    margin-bottom:20px;
+    border:1px solid rgba(255,255,255,.08);
+}
+
+.wa-box input{
+    height:65px;
+}
+
+.wa-box textarea{
+    min-height:170px;
+    resize:none;
+}
+
+.wa-box input::placeholder,
+.wa-box textarea::placeholder{
+    color:#ccc;
+}
+
+.wa-box button{
+    width:100%;
+    height:65px;
+    border:none;
+    border-radius:60px;
+    background:#25D366;
+    color:white;
+    font-size:17px;
+    font-weight:600;
+    cursor:pointer;
+    transition:.4s;
+}
+
+.wa-box button:hover{
+    transform:scale(1.02);
+    box-shadow:0 0 30px rgba(37,211,102,.3);
+}
+
+@media(max-width:768px){
+
+.wa-box{
+    padding:35px 20px;
+}
+
+.wa-box h2{
+    font-size:42px;
+}
+
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="bg"></div>
+<div class="glow1"></div>
+<div class="glow2"></div>
+
+<!-- HERO -->
+
+<section class="hero">
+
+<div class="hero-content">
+
+<h3>THE WEDDING OF</h3>
+
+<h1>Padia & Levi</h1>
+
+<div class="line"></div>
+
+<p>14 JUNI 2026</p>
+
+<a href="#couple" class="open-btn">
+Buka Undangan
+</a>
+
+</div>
+
+</section>
+
+<!-- COUPLE -->
+
+<section class="section" id="couple">
+
+<div class="card">
+
+<div class="title">
+<h2>Assalamu'alaikum</h2>
+
+<p>
+Dengan penuh rasa syukur dan bahagia,<br>
+kami mengundang Anda untuk hadir di hari istimewa kami.
+</p>
+</div>
+
+<div class="couple">
+
+<div class="person">
+
+<img src="foto3.jpg">
+
+<h1>Levi</h1>
+
+<p>
+Putra dari Bapak Alm.Solihin & Ibu Almh.Elis Karniawati
+</p>
+
+</div>
+
+<div class="person">
+
+<img src="foto2.jpg">
+
+<h1>Padia</h1>
+
+<p>
+Putri dari Bapak Endang & Ibu Almh.Rohayati & Nenah
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- COUNTDOWN -->
+
+<section class="section">
+
+<div class="card">
+
+<div class="title">
+<h2>Countdown</h2>
+
+<p>
+Menghitung hari menuju momen paling indah.
+</p>
+</div>
+
+<div class="countdown">
+
+<div class="box">
+<h1 id="days">0</h1>
+<span>HARI</span>
+</div>
+
+<div class="box">
+<h1 id="hours">0</h1>
+<span>JAM</span>
+</div>
+
+<div class="box">
+<h1 id="minutes">0</h1>
+<span>MENIT</span>
+</div>
+
+<div class="box">
+<h1 id="seconds">0</h1>
+<span>DETIK</span>
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- LOCATION -->
+
+<section class="section">
+
+<div class="card location">
+
+<h1>Wedding Venue</h1>
+
+<p>
+Kampung Buka Tanah Kecamatan Kertasari Kabupaten<br>
+Bandung, Jawa Barat<br><br>
+
+Minggu, 14 Juni 2026<br>
+09.00 WIB - Selesai
+</p>
+
+<a 
+href="https://maps.app.goo.gl/1PQxmSfxZjibWY46A"
+target="_blank"
+class="maps-btn"
+>
+Lihat Lokasi
+</a>
+
+</div>
+
+</section>
+
+<section class="section">
+
+<div class="card">
+
+<div class="title">
+<h2>Our Gallery</h2>
+
+<p>
+Cerita perjalanan cinta kami dalam beberapa momen indah ✨
+</p>
+</div>
+
+<div class="gallery">
+
+<div class="gallery-item big">
+<img src="foto4.jpg">
+
+<div class="overlay">
+</div>
+</div>
+
+<div class="gallery-item">
+<img src="foto5.jpg">
+
+<div class="overlay">
+</div>
+</div>
+
+<div class="gallery-item">
+<img src="foto6.jpg">
+
+<div class="overlay">
+</div>
+</div>
+
+<div class="gallery-item wide">
+<img src="foto7.jpg">
+
+<div class="overlay">
+</div>
+</div>
+
+<div class="gallery-item">
+<img src="foto8.jpg">
+
+<div class="overlay">
+</div>
+</div>
+
+<div class="gallery-item">
+<img src="foto9.jpg">
+
+<div class="overlay">
+</div>
+</div>
+
+<div class="gallery-item">
+<img src="foto10.jpg">
+
+<div class="overlay">
+</div>
+</div>
+
+<div class="gallery-item wide">
+<img src="foto11.jpg">
+
+<div class="overlay">
+</div>
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- DANA -->
+
+<section class="section">
+
+<div class="card">
+
+<div class="title">
+<h2>Wedding Gift</h2>
+
+<p>
+Doa restu Anda merupakan hadiah terindah bagi kami.<br>
+Namun jika ingin memberikan tanda kasih,
+dapat melalui rekening berikut ✨
+</p>
+</div>
+
+<div class="rekening-wrapper">
+
+<div class="rekening-card">
+
+<img 
+src="dana.png"
+class="bank-logo"
+>
+
+<h3>Dana</h3>
+
+<h1 id="rek1">
+083872886300
+</h1>
+
+<p>
+a.n Padia Nazwa
+</p>
+
+<button onclick="copyRek('083872886300')" class="copy-btn">
+Salin Nomor
+</button>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<div class="wa-box">
+
+<h2>Ucapan & Doa</h2>
+
+<input 
+type="text" 
+id="nama"
+placeholder="Nama Anda"
+/>
+
+<textarea 
+id="pesan"
+placeholder="Tulis ucapan & doa..."
+></textarea>
+
+<button onclick="sendWish()">
+Kirim Ucapan
+</button>
+
+</div>
+
+<!-- FOOTER -->
+
+<footer>
+
+<h1>Padia & Levi</h1>
+
+<p>
+Thank you for your presence & blessing ✨
+</p>
+
+</footer>
+
+<!-- MUSIC -->
+
+<button class="music" onclick="toggleMusic()">
+♫
+</button>
+
+<audio id="music" loop>
+<source src="song2.mp3" type="audio/mp3">
+</audio>
+
+<script>
+
+const targetDate = new Date("June 14, 2026 07:00:00").getTime();
+
+setInterval(() => {
+
+const now = new Date().getTime();
+
+const distance = targetDate - now;
+
+const days = Math.floor(distance / (1000 * 60 * 60 * 24));
+const hours = Math.floor((distance % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+const minutes = Math.floor((distance % (1000 * 60 * 60)) / (1000 * 60));
+const seconds = Math.floor((distance % (1000 * 60)) / 1000);
+
+document.getElementById("days").innerHTML = days;
+document.getElementById("hours").innerHTML = hours;
+document.getElementById("minutes").innerHTML = minutes;
+document.getElementById("seconds").innerHTML = seconds;
+
+},1000);
+
+function toggleMusic(){
+
+const music = document.getElementById("music");
+
+if(music.paused){
+music.play();
+}else{
+music.pause();
+}
+
+}
+
+</script>
+
+<script>
+
+function copyRek(number){
+
+navigator.clipboard.writeText(number);
+
+alert("Nomor rekening berhasil disalin ✨");
+
+}
+
+</script>
+
+<script>
+
+function sendWish(){
+
+const nama = document.getElementById("nama").value;
+const pesan = document.getElementById("pesan").value;
+
+const phone = "6283845350715"; // nomor pengantin
+
+const text =
+`✨ Ucapan Pernikahan ✨
+
+Nama: ${nama}
+
+Pesan:
+${pesan}`;
+
+const url =
+`https://wa.me/${phone}?text=${encodeURIComponent(text)}`;
+
+window.open(url,'_blank');
+
+}
+
+</script>
+
+</body>
+</html>
